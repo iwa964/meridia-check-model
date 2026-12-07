@@ -1,10 +1,10 @@
 {
   "source": {
     "repository": "iwa964/MeridiaGame",
-    "commit": "5f9de63a6e154537481af2a596994dba6acd92f1",
+    "commit": "a0d3d57c987bbd9c9f0afeb453a9f6eb3cc948ea",
     "skill_catalog": {
       "path": "Scripts/profile/skill/SkillBank.gd",
-      "blob_sha": "63bac9ad4e1e597f6ee6a145dedeb4be471e80f0"
+      "blob_sha": "1fd91d2f648ea56e544357c0ff11a182ea4a3899"
     },
     "attribute_catalog": {
       "path": "server/check_turn.py",
@@ -315,7 +315,13 @@
       "initial": "15"
     },
     {
-      "name": "Knife",
+      "name": "Greatsword",
+      "category": "combat",
+      "subcategory": "cold weapons",
+      "initial": "1"
+    },
+    {
+      "name": "Dagger",
       "category": "combat",
       "subcategory": "cold weapons",
       "initial": "10"
@@ -349,6 +355,12 @@
       "category": "combat",
       "subcategory": "cold weapons",
       "initial": "5"
+    },
+    {
+      "name": "Lance",
+      "category": "combat",
+      "subcategory": "cold weapons",
+      "initial": "1"
     },
     {
       "name": "Pistol",
