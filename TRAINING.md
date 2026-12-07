@@ -133,7 +133,7 @@ How the training is set up:
 | LoRA | r 16, alpha 32, dropout 0.05, all linear layers | A common starting point. The adapter is small, the base weights stay untouched, and switching base models is a config change. |
 | learning rate | 2e-4, cosine, 10% warmup | The usual LoRA range (1e-4 – 3e-4). |
 | epochs × batch | 5 × (4 × 2 accumulation) | ~100 examples leave ~80 for training: about 10 steps per epoch, about 50 in total. Small data needs several passes. If `eval_loss` rises while training loss falls, use fewer epochs. |
-| max_seq_length | 1024 | System prompt (the 69 rollable skills of the current snapshot) + one scene + a ~30-token answer. Raise it if a run refuses a row; never truncate. |
+| max_seq_length | 1024 | System prompt (the 71 rollable skills of the current snapshot) + one scene + a ~30-token answer. Raise it if a run refuses a row; never truncate. |
 | language | `en` | Catalog names and the game's request contract are English. `zh` is one config switch away and is worth comparing once validation has enough rows. |
 | decoding | greedy, 64 new tokens | The answer is a ~30-token JSON object. |
 
